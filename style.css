@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  padding: 0;
+  /* text-align: center; */
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+header {
+  text-align: center;
+  background-color: darkslategrey;
+  padding: 15px;
+  color: antiquewhite;
+}
+
+#nav-bar {
+  /* display: flex; */
+  /* max-width: 100%; */
+  /* align-items: space-between; */
+  background-color: rgb(41, 91, 91);
+  text-align: center;
+  gap: 70px;
+  display: flex;
+  padding: 10px;
+  justify-content: space-evenly;
+}
+
+#nav-bar a {
+  color: aliceblue;
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  gap: 10px;
+}
+
+aside {
+  padding: 20px;
+  margin: 10px;
+  /* height: fit-content;    */
+  width: 250px;
+  background-color: rgb(244, 239, 232);
+  border: 1px solid rgb(157, 152, 145);
+}
+
+aside ul {
+  list-style: none;
+}
+
+table {
+  padding: 10px;
+  border-collapse: collapse;
+}
+
+table td {
+  padding: 15px;
+  border: 1px solid rgb(208, 202, 202);
+}
+
+.skill {
+  margin: 8px 0;
+}
+.bar {
+  background: #ddd;
+  border-radius: 5px;
+  height: 15px;
+}
+.fill {
+  background: #2c3e50;
+  height: 15px;
+  border-radius: 5px;
+}
+
+#skills {
+  margin-right: 40px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+label {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+/* .row {
+  display: flex;
+  gap: 15px;
+} */
+.row > div {
+  flex: 1;
+}
+button.submit {
+  background: #2c3e50;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#contact-form{
+    margin-right: 40px;
+    margin-bottom: 40px;
+}
+
+footer{
+    text-align: center;
+    background-color: darkslategrey;
+    color: whitesmoke;
+    padding: 10px;
+}
+
+
+.project-cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-right: 40px;
+}
+
+.card{
+    background-color: rgb(218, 230, 230);
+    padding: 10px;
+    border: 1px solid #2c3e50;
+}
+
+.filter-buttons{
+    display: flex;
+    gap: 10px;
+}
+
+.filter-buttons button{
+    padding: 7px;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h3>Kalyani Patil</h3>
+      <p>Developer | Data Structures and Algorithms</p>
+    </header>
+    <nav id="nav-bar">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact me</a>
+    </nav>
+    <div class="container">
+      <aside>
+        <h4>Info</h4>
+        <ul>
+          <li>location: Pune</li>
+          <li>location: Pune</li>
+          <li>location: Pune</li>
+          <li>location: Pune</li>
+        </ul>
+        <h4>Hobbies</h4>
+        <ul>
+          <li>location: Pune</li>
+          <li>location: Pune</li>
+          <li>location: Pune</li>
+          <li>location: Pune</li>
+        </ul>
+      </aside>
+      <main>
+        <section id="about">
+          <h3>About Me</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. A tempore
+            voluptatum dolore ratione illum velit nam delectus consequuntur
+            molestias omnis rerum eligendi officia corrupti in ullam, aspernatur
+            dignissimos sequi natus.
+          </p>
+        </section>
+        <section id="education">
+          <h3>Education</h3>
+          <table>
+            <tr>
+              <th>Degree</th>
+              <th>College</th>
+              <th>Year</th>
+              <th>Score</th>
+            </tr>
+            <tr>
+              <td rowspan="2">B.Tech CSE</td>
+              <td>PICT Pune</td>
+              <td>2022–2026</td>
+              <td>8.7 CGPA</td>
+            </tr>
+            <tr>
+              <td colspan="2">Specialization: Web & AI</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>HSC (12th)</td>
+              <td>Symbiosis Jr. College</td>
+              <td>2022</td>
+              <td>91%</td>
+            </tr>
+            <tr>
+              <td>SSC (10th)</td>
+              <td>DPS Pune</td>
+              <td>2020</td>
+              <td>95%</td>
+            </tr>
+          </table>
+        </section>
+        <section id="skills">
+          <h3>Skills</h3>
+          <div class="skill">
+            HTML
+            <div class="bar"><div class="fill" style="width: 95%"></div></div>
+          </div>
+          <div class="skill">
+            CSS
+            <div class="bar"><div class="fill" style="width: 85%"></div></div>
+          </div>
+          <div class="skill">
+            JavaScript
+            <div class="bar"><div class="fill" style="width: 75%"></div></div>
+          </div>
+          <div class="skill">
+            Python
+            <div class="bar"><div class="fill" style="width: 70%"></div></div>
+          </div>
+          <div class="skill">
+            MySQL
+            <div class="bar"><div class="fill" style="width: 65%"></div></div>
+          </div>
+        </section>
+        <section id="projects">
+          <h3>Projects</h3>
+          <div class="filter-buttons">
+            <button onclick="filterProjects('all')">All</button>
+            <button onclick="filterProjects('web')">Web</button>
+            <button onclick="filterProjects('flutter')">Flutter</button>
+            <button onclick="filterProjects('python')">Python</button>
+          </div>
+          <div class="project-cards">
+            <div class="card" data-category="web">
+              <h4>Portfolio Website</h4>
+              <p>HTML, CSS portfolio project</p>
+            </div>
+
+            <div class="card" data-category="flutter">
+              <h4>Quiz App</h4>
+              <p>Built using Flutter</p>
+            </div>
+
+            <div class="card" data-category="python">
+              <h4>Face Recognition</h4>
+              <p>OpenCV + Python project</p>
+            </div>
+
+            <div class="card" data-category="web">
+              <h4>Notes App</h4>
+              <p>LocalStorage based web app</p>
+            </div>
+          </div>
+        </section>
+        <section id="contact-form">
+          <h3>Contact Me</h3>
+          <form>
+            <label>Name</label>
+            <input type="text" id="name" />
+            <label>Email</label>
+            <input type="email" id="email" />
+            <label>Course</label>
+            <select name="course" id="course">
+              <option>Web</option>
+              <option>Web</option>
+              <option>Web</option>
+              <option>Web</option>
+            </select>
+            <label>Message</label>
+            <textarea name="message" id="message"></textarea>
+            <button type="submit">submit</button>
+          </form>
+        </section>
+      </main>
+    </div>
+    <footer>hello</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
